@@ -1,0 +1,27 @@
+# Dependências
+node_modules/
+.DS_Store
+dist/
+dist-ssr/
+*.local
+
+# --- DADOS SENSÍVEIS (PROIBIDO COMMITAR) ---
+Faturas/
+src/data/expenses.json
+src/data/transactions.json
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

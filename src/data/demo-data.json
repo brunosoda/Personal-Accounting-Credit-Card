@@ -1,0 +1,74 @@
+[
+    {
+        "Data": "2026-03-01",
+        "Descrição": "Uber *CORRIDA",
+        "Valor": 22.50,
+        "Categoria": "transport",
+        "Tipo": "Débito",
+        "Detalhes": null,
+        "source": "Inter"
+    },
+    {
+        "Data": "2026-03-02",
+        "Descrição": "Pão de Açúcar",
+        "Valor": 150.80,
+        "Categoria": "supermarket",
+        "Tipo": "Débito",
+        "Detalhes": null,
+        "source": "Inter"
+    },
+    {
+        "Data": "2026-03-05",
+        "Descrição": "Amazon Prime",
+        "Valor": 14.90,
+        "Categoria": "bills/subscriptions/memberships",
+        "Tipo": "Débito",
+        "Detalhes": null,
+        "source": "Mercado Pago"
+    },
+    {
+        "Data": "2026-03-08",
+        "Descrição": "Drogasil",
+        "Valor": 45.00,
+        "Categoria": "health",
+        "Tipo": "Débito",
+        "Detalhes": null,
+        "source": "Inter"
+    },
+    {
+        "Data": "2026-03-10",
+        "Descrição": "Restaurante Sabor",
+        "Valor": 89.90,
+        "Categoria": "eating out",
+        "Tipo": "Débito",
+        "Detalhes": null,
+        "source": "Mercado Pago"
+    },
+    {
+        "Data": "2026-03-12",
+        "Descrição": "Petz",
+        "Valor": 120.00,
+        "Categoria": "pet",
+        "Tipo": "Parcela",
+        "Detalhes": "1/3",
+        "source": "Inter"
+    },
+    {
+        "Data": "2026-03-15",
+        "Descrição": "Netlifx",
+        "Valor": 55.90,
+        "Categoria": "bills/subscriptions/memberships",
+        "Tipo": "Débito",
+        "Detalhes": null,
+        "source": "Mercado Pago"
+    },
+    {
+        "Data": "2026-03-18",
+        "Descrição": "Mercado Livre - Compra",
+        "Valor": 250.00,
+        "Categoria": "online shopping",
+        "Tipo": "Parcela",
+        "Detalhes": "2/5",
+        "source": "Mercado Pago"
+    }
+]

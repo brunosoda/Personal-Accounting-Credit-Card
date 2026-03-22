@@ -1,0 +1,4 @@
+# Custom Rules
+- Sempre depois de uma grande mudança (refatoração, nova funcionalidade, mudanças consideráveis em muitos arquivos, etc), lembre o usuário de ativar o workflow **AutoCommit**. 
+- O aviso de lembrete deve conter a sugestão do atalho "`/workflow-auto-commit`".
+- Envie o lembrete usando vários emojis vermelhos 🔴🚨🛑 para chamar atenção.
